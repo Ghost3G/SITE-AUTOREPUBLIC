@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Véhicules - AUTOREPUBLIC</title>
+    <link rel="icon" href="logo-officiel/logo.png" type="image/png">
+    <script src="site-config.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+</head>
+<body>
+    
+
+    <!-- Page Hero Immersive -->
+    <section class="page-hero" style="position: relative; padding: 12rem 0 8rem; background-image: url('slider-images/072d08f56138744d0c62e720554950c1.jpeg'); background-size: cover; background-position: center; border-bottom: 1px solid rgba(255,255,255,0.05);">
+        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,10,12,0.85), rgba(10,10,12,0.98)); backdrop-filter: blur(2px);"></div>
+        <div class="container" style="position: relative; z-index: 2; text-align: center;">
+            <div class="section-badge" style="background: rgba(197, 160, 89, 0.1); border: 1px solid rgba(197, 160, 89, 0.3); color: var(--gold-accent); margin: 0 auto 2rem;">
+                <i class="fas fa-gem"></i>
+                <span>Le Showroom</span>
+            </div>
+            <h1 class="page-title" style="color: white; font-size: clamp(3rem, 6vw, 5rem); margin-bottom: 1.5rem; letter-spacing: -0.02em;">Collection <span style="color: var(--gold-accent); font-style: italic; font-weight: 300;">Exclusive</span></h1>
+            <p class="page-subtitle" style="color: rgba(255,255,255,0.6); font-size: 1.25rem; max-width: 600px; margin: 0 auto; line-height: 1.8;">L'excellence automobile à votre portée. Découvrez notre sélection rigoureuse de véhicules premium, prêts à sublimer votre quotidien.</p>
+        </div>
+    </section>
+
+    <!-- Véhicules Section -->
+    <section id="vehicules" class="section section--surface vehicles">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-car"></i>
+                    <span>Catalogue premium</span>
+                </div>
+                <h2>Notre sélection de véhicules</h2>
+                <p>Des modèles neufs, d'occasion certifiée ou en location prestige. Chaque véhicule est minutieusement inspecté pour répondre aux standards d'excellence les plus stricts.</p>
+            </div>
+            <div class="vehicles-toolbar">
+                <div class="vehicle-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="neuf">Neufs</button>
+                    <button class="filter-btn" data-filter="occasion">Occasion</button>
+                    <button class="filter-btn" data-filter="location">Location</button>
+                </div>
+                <div class="vehicles-toolbar__controls">
+                    <div class="vehicle-search-wrap">
+                        <i class="fas fa-search"></i>
+                        <input type="search" id="vehicle-search" placeholder="Rechercher un modèle…" aria-label="Rechercher un véhicule">
+                    </div>
+                    <select id="vehicle-brand-filter" class="vehicle-select" aria-label="Filtrer par marque">
+                        <option value="all">Toutes les marques</option>
+                    </select>
+                    <select id="vehicle-sort" class="vehicle-select" aria-label="Trier les véhicules">
+                        <option value="default">Tri par défaut</option>
+                        <option value="featured">Mis en avant</option>
+                        <option value="title">Nom A → Z</option>
+                        <option value="photos">Plus de photos</option>
+                    </select>
+                </div>
+            </div>
+            <p id="vehicles-counter" class="vehicles-counter" aria-live="polite"></p>
+            <div id="vehicles-grid" class="vehicles-grid"></div>
+            <div class="vehicles-load-more-wrap">
+                <button id="vehicles-load-more" class="btn btn-primary vehicles-load-more" type="button">
+                    <span>Voir plus de véhicules</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marques Section -->
+    <section class="section section--dark brands">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i class="fas fa-industry"></i>
+                    <span>Constructeurs partenaires</span>
+                </div>
+                <h2>Marques représentées</h2>
+                <p>Un réseau officiel nous permettant d'assurer livraison, garantie et maintenance dans le respect des standards.</p>
+            </div>
+            <div class="brands-grid">
+                <div class="brand-item" style="--brand-color: #9c9fa2;">
+                    <div class="brand-logo lexus">
+                        <img src="images/marques/lexus.png" alt="Logo Lexus" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Lexus</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #eb0a1e;">
+                    <div class="brand-logo toyota">
+                        <img src="images/marques/toyota.png" alt="Logo Toyota" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Toyota</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #7c8a2d;">
+                    <div class="brand-logo range-rover">
+                        <img src="images/marques/range-rover.svg" alt="Logo Range Rover" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Range Rover</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #00adef;">
+                    <div class="brand-logo mercedes">
+                        <img src="images/marques/mercedes.png" alt="Logo Mercedes-Benz" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Mercedes</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #0066b1;">
+                    <div class="brand-logo bmw">
+                        <img src="images/marques/bmw.png" alt="Logo BMW" loading="lazy" width="120" height="48">
+                        <span class="brand-name">BMW</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #d5001c;">
+                    <div class="brand-logo porsche">
+                        <img src="images/marques/porsche.png" alt="Logo Porsche" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Porsche</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #910a2d;">
+                    <div class="brand-logo mazda">
+                        <img src="images/marques/mazda.png" alt="Logo Mazda" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Mazda</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #c3002f;">
+                    <div class="brand-logo nissan">
+                        <img src="images/marques/nissan.png" alt="Logo Nissan" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Nissan</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #e40521;">
+                    <div class="brand-logo honda">
+                        <img src="images/marques/honda.png" alt="Logo Honda" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Honda</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #002c5f;">
+                    <div class="brand-logo hyundai">
+                        <img src="images/marques/hyundai.png" alt="Logo Hyundai" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Hyundai</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #ffcc33;">
+                    <div class="brand-logo renault">
+                        <img src="images/marques/renault.png" alt="Logo Renault" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Renault</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #000000;">
+                    <div class="brand-logo peugeot">
+                        <img src="images/marques/peugeot.png" alt="Logo Peugeot" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Peugeot</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #bb162b;">
+                    <div class="brand-logo audi">
+                        <img src="images/marques/audi.png" alt="Logo Audi" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Audi</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #003478;">
+                    <div class="brand-logo kia">
+                        <img src="images/marques/kia.png" alt="Logo Kia" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Kia</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #e60012;">
+                    <div class="brand-logo mitsubishi">
+                        <img src="images/marques/mitsubishi.png" alt="Logo Mitsubishi" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Mitsubishi</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #0f8b4c;">
+                    <div class="brand-logo suzuki">
+                        <img src="images/marques/suzuki.png" alt="Logo Suzuki" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Suzuki</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #1c1c1c;">
+                    <div class="brand-logo jeep">
+                        <img src="images/marques/jeep.png" alt="Logo Jeep" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Jeep</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #001e50;">
+                    <div class="brand-logo volkswagen">
+                        <img src="images/marques/volkswagen.png" alt="Logo Volkswagen" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Volkswagen</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #003478;">
+                    <div class="brand-logo ford">
+                        <img src="images/marques/ford.png" alt="Logo Ford" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Ford</span>
+                    </div>
+                </div>
+                <div class="brand-item" style="--brand-color: #0c2340;">
+                    <div class="brand-logo infiniti">
+                        <img src="images/marques/infiniti.png" alt="Logo Infiniti" loading="lazy" width="120" height="48">
+                        <span class="brand-name">Infiniti</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="components.js" defer></script>
+    <script src="logo-loader.js" defer></script>
+    <script src="seo.js" defer></script>
+    <script src="i18n-translations.js" defer></script>
+    <script src="i18n-pages.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="forms.js" defer></script>
+    <script src="vehicules-catalog.js" defer></script>
+    <script src="vehicules-utils.js" defer></script>
+    <script src="vehicules-detail.js" defer></script>
+    <script src="vehicules-gallery.js" defer></script>
+    <script src="script-optimized.js" defer></script>
+</body>
+</html>

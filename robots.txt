@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.autorepublic.cd/sitemap.xml
+
+Disallow: /images/vehicules/
+Allow: /images/vehicules/web/

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - AUTOREPUBLIC</title>
+    <link rel="icon" href="logo-officiel/logo.png" type="image/png">
+    <script src="site-config.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles.min.css">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+</head>
+<body>
+    
+
+
+    <!-- Reservation Hero Immersive (Editorial Parallax) -->
+    <section class="section parallax-cta" style="min-height: 50vh; padding-top: 10rem;">
+        <div class="parallax-bg" style="background-image: url('reservation-image/homme-beau-et-elegant-dans-un-salon-de-voiture.jpg');"></div>
+        <div class="parallax-overlay"></div>
+        <div class="container parallax-container">
+            <div class="section-badge" style="background: rgba(197, 160, 89, 0.15); border: var(--border-gold); color: var(--gold-accent); margin: 0 auto 2rem;">
+                <i class="fas fa-key"></i>
+                <span style="color:white;">Prestige Booking AutoRepublic</span>
+            </div>
+            <h1 style="font-size: clamp(3.5rem, 6vw, 5rem); color: white; margin-bottom: 2rem; line-height: 1.1; font-family: 'Outfit'; font-weight: 700;">L'Art de <span style="color: var(--gold-accent); font-style: italic;">l'Expérience</span></h1>
+            <p style="font-size: 1.25rem; color: rgba(255,255,255,0.8); line-height: 1.8; margin-bottom: 3rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                Accédez à notre flotte automobile exclusive en bénéficiant de notre processus de réservation VIP. Une prise en charge sur-mesure pour satisfaire vos exigences les plus élevées.
+            </p>
+            <div class="hero-actions" style="margin-top: 3rem;">
+                <a href="#reservationForm" id="scrollToForm" class="btn glass-btn" style="border-radius: 50px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+                    <i class="fas fa-arrow-down" style="margin-right: 0.5rem; color: var(--gold-accent);"></i> Accéder au formulaire privé
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de Réservation VIP -->
+
+    <section class="section section--light reservation-form-section" id="reservationForm" style="padding: 8rem 0; background: var(--surface-color);">
+        <div class="container">
+            <div class="section-header-modern" style="text-align: center; margin-bottom: 5rem;">
+                <div class="section-badge" style="margin: 0 auto 2rem; background: var(--white); border: 1px solid rgba(0,0,0,0.1); color: var(--primary-color);">
+                    <i class="fas fa-pen-nib" style="color: var(--gold-accent);"></i>
+                    <span>Service Conciergerie</span>
+                </div>
+                <div class="header-decoration" style="display:none;">
+                    <div class="decoration-line"></div>
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-line"></div>
+                </div>
+                <h2 class="section-title-modern">Formulaire de Réservation</h2>
+                <p class="section-subtitle-modern">
+                    Remplissez ce formulaire pour réserver votre véhicule. 
+                    Nous vous contacterons dans les plus brefs délais.
+                </p>
+            </div>
+
+            <div class="reservation-form-container premium-form-card" style="background: var(--white); border-radius: 32px; padding: 4rem; box-shadow: var(--shadow-luxury); border: var(--border-soft); max-width: 1000px; margin: 0 auto;">
+                <div class="form-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Informations personnelles</h4>
+                            <p>Vos coordonnées</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Détails de la réservation</h4>
+                            <p>Véhicule et dates</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Options supplémentaires</h4>
+                            <p>Services additionnels</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Confirmation</h4>
+                            <p>Récapitulatif</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="reservation-form" id="reservationForm">
+                    <!-- Étape 1: Informations personnelles -->
+                    <div class="form-step active" data-step="1">
+                        <div class="form-header">
+                            <h3><i class="fas fa-user"></i> Informations personnelles</h3>
+                            <p>Veuillez renseigner vos coordonnées</p>
+                        </div>
+                        
+                        <div class="form-row-modern">
+                            <div class="input-group-modern">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="firstName" name="firstName" required>
+                                <label for="firstName">Prénom *</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="input-group-modern">
+                                <i class="fas fa-user input-icon"></i>
+                                <input type="text" id="lastName" name="lastName" required>
+                                <label for="lastName">Nom *</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-row-modern">
+                            <div class="input-group-modern">
+                                <i class="fas fa-envelope input-icon"></i>
+                                <input type="email" id="email" name="email" required>
+                                <label for="email">Email *</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="input-group-modern">
+                                <i class="fas fa-phone input-icon"></i>
+                                <input type="tel" id="phone" name="phone" required>
+                                <label for="phone">Téléphone *</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="input-group-modern">
+                            <i class="fas fa-map-marker-alt input-icon"></i>
+                            <input type="text" id="address" name="address" required>
+                            <label for="address">Adresse complète *</label>
+                            <div class="input-line"></div>
+                        </div>
+
+                        <div class="form-row-modern">
+                            <div class="input-group-modern">
+                                <i class="fas fa-id-card input-icon"></i>
+                                <input type="text" id="idNumber" name="idNumber" required>
+                                <label for="idNumber">Numéro de pièce d'identité *</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="input-group-modern">
+                                <i class="fas fa-calendar input-icon"></i>
+                                <input type="date" id="birthDate" name="birthDate" required>
+                                <label for="birthDate">Date de naissance *</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Étape 2: Détails de la réservation -->
+                    <div class="form-step" data-step="2">
+                        <div class="form-header">
+                            <h3><i class="fas fa-car"></i> Détails de la réservation</h3>
+                            <p>Sélectionnez votre véhicule et vos dates</p>
+                        </div>
+
+                        <div class="form-row-modern">
+                            <div class="select-group-modern">
+                                <i class="fas fa-car input-icon"></i>
+                                <select id="vehicleType" name="vehicleType" required>
+                                    <option value="">Sélectionnez un type de véhicule</option>
+                                    <option value="sedan">Berline</option>
+                                    <option value="suv">SUV</option>
+                                    <option value="hatchback">Citadine</option>
+                                    <option value="coupe">Coupé</option>
+                                    <option value="convertible">Cabriolet</option>
+                                    <option value="luxury">Luxe</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-arrow"></i>
+                            </div>
+                            <div class="select-group-modern">
+                                <i class="fas fa-cogs input-icon"></i>
+                                <select id="transmission" name="transmission" required>
+                                    <option value="">Type de transmission</option>
+                                    <option value="manual">Manuelle</option>
+                                    <option value="automatic">Automatique</option>
+                                </select>
+                                <i class="fas fa-chevron-down select-arrow"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-row-modern">
+                            <div class="input-group-modern">
+                                <i class="fas fa-calendar-alt input-icon"></i>
+                                <input type="date" id="startDate" name="startDate" required>
+                                <label for="startDate">Date de début *</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="input-group-modern">
+                                <i class="fas fa-calendar-alt input-icon"></i>
+                                <input type="date" id="endDate" name="endDate" required>
+                                <label for="endDate">Date de fin *</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-row-modern">
+                            <div class="input-group-modern">
+                                <i class="fas fa-clock input-icon"></i>
+                                <input type="time" id="startTime" name="startTime" required>
+                                <label for="startTime">Heure de début *</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="input-group-modern">
+                                <i class="fas fa-clock input-icon"></i>
+                                <input type="time" id="endTime" name="endTime" required>
+                                <label for="endTime">Heure de fin *</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+
+                        <div class="input-group-modern">
+                            <i class="fas fa-map-marker-alt input-icon"></i>
+                            <input type="text" id="pickupLocation" name="pickupLocation" required>
+                            <label for="pickupLocation">Lieu de prise en charge *</label>
+                            <div class="input-line"></div>
+                        </div>
+                    </div>
+
+                    <!-- Étape 3: Options supplémentaires -->
+                    <div class="form-step" data-step="3">
+                        <div class="form-header">
+                            <h3><i class="fas fa-plus-circle"></i> Options supplémentaires</h3>
+                            <p>Personnalisez votre réservation</p>
+                        </div>
+
+                        <div class="options-grid">
+                            <div class="option-card">
+                                <div class="option-header">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <h4>Assurance complète</h4>
+                                </div>
+                                <p>Protection maximale pour votre tranquillité</p>
+                                <div class="option-price">+25€/jour</div>
+                                <label class="checkbox-group-modern">
+                                    <input type="checkbox" name="insurance" value="full">
+                                    <span class="checkbox-label">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Ajouter l'assurance complète</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div class="option-card">
+                                <div class="option-header">
+                                    <i class="fas fa-baby"></i>
+                                    <h4>Siège enfant</h4>
+                                </div>
+                                <p>Siège auto pour enfant (0-12 ans)</p>
+                                <div class="option-price">+10€/jour</div>
+                                <label class="checkbox-group-modern">
+                                    <input type="checkbox" name="childSeat" value="yes">
+                                    <span class="checkbox-label">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Ajouter un siège enfant</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div class="option-card">
+                                <div class="option-header">
+                                    <i class="fas fa-snowflake"></i>
+                                    <h4>Équipements hiver</h4>
+                                </div>
+                                <p>Chaînes, pneus neige, grattoir</p>
+                                <div class="option-price">+15€/jour</div>
+                                <label class="checkbox-group-modern">
+                                    <input type="checkbox" name="winterEquipment" value="yes">
+                                    <span class="checkbox-label">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Ajouter l'équipement hiver</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div class="option-card">
+                                <div class="option-header">
+                                    <i class="fas fa-route"></i>
+                                    <h4>GPS</h4>
+                                </div>
+                                <p>Navigation GPS intégrée</p>
+                                <div class="option-price">+8€/jour</div>
+                                <label class="checkbox-group-modern">
+                                    <input type="checkbox" name="gps" value="yes">
+                                    <span class="checkbox-label">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Ajouter le GPS</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="textarea-group">
+                            <div class="input-group-modern">
+                                <i class="fas fa-comment input-icon"></i>
+                                <textarea id="specialRequests" name="specialRequests" rows="4"></textarea>
+                                <label for="specialRequests">Demandes spéciales (optionnel)</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Étape 4: Confirmation -->
+                    <div class="form-step" data-step="4">
+                        <div class="form-header">
+                            <h3><i class="fas fa-check-circle"></i> Confirmation</h3>
+                            <p>Vérifiez les détails de votre réservation</p>
+                        </div>
+
+                        <div class="confirmation-summary">
+                            <div class="summary-section">
+                                <h4><i class="fas fa-user"></i> Informations personnelles</h4>
+                                <div class="summary-content" id="personalSummary"></div>
+                            </div>
+
+                            <div class="summary-section">
+                                <h4><i class="fas fa-car"></i> Détails de la réservation</h4>
+                                <div class="summary-content" id="reservationSummary"></div>
+                            </div>
+
+                            <div class="summary-section">
+                                <h4><i class="fas fa-plus"></i> Options sélectionnées</h4>
+                                <div class="summary-content" id="optionsSummary"></div>
+                            </div>
+
+                            <div class="summary-section total-section">
+                                <h4><i class="fas fa-calculator"></i> Total estimé</h4>
+                                <div class="total-amount" id="totalAmount">Calcul en cours...</div>
+                            </div>
+                        </div>
+
+                        <div class="checkbox-group-modern">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms" class="checkbox-label">
+                                <span class="checkbox-custom"></span>
+                                <span>J'accepte les <a href="cgv.html" class="terms-link">conditions générales</a> et la <a href="confidentialite.html" class="terms-link">politique de confidentialité</a> *</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Boutons de navigation -->
+                    <div class="form-navigation">
+                        <button type="button" class="btn-nav prev-btn" id="prevBtn" style="display: none;">
+                            <i class="fas fa-arrow-left"></i>
+                            Précédent
+                        </button>
+                        <button type="button" class="btn-nav next-btn" id="nextBtn">
+                            Suivant
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button type="submit" class="btn-nav submit-btn" id="submitBtn" style="display: none;">
+                            <i class="fas fa-paper-plane"></i>
+                            Confirmer la réservation
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section Avantages (Giant Typography) -->
+    <section class="section why-choose-us-section" style="padding: 8rem 0; background: var(--white);">
+        <div class="container why-container">
+            <div class="why-header">
+                <div class="section-badge">
+                    <i class="fas fa-gem"></i>
+                    <span>Prestige Booking</span>
+                </div>
+                <h2>L'engagement d'un service irréprochable.</h2>
+            </div>
+            
+            <div class="why-reasons-grid">
+                <div class="reason-item">
+                    <span class="giant-number">01</span>
+                    <div class="reason-content">
+                        <h3>Réservation Instantanée VIP</h3>
+                        <p>Validation sécurisée et confirmation immédiate par nos conseillers dédiés, sans aucun délai d'attente.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <span class="giant-number">02</span>
+                    <div class="reason-content">
+                        <h3>Transactions Sécurisées</h3>
+                        <p>Infrastructures technologiques de pointe garantissant une stricte confidentialité de toutes vos données.</p>
+                    </div>
+                </div>
+                <div class="reason-item">
+                    <span class="giant-number">03</span>
+                    <div class="reason-content">
+                        <h3>Conciergerie 24/7</h3>
+                        <p>Une ligne directe avec nos experts disponible de jour comme de nuit pour assister chaque étape de votre mobilité.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="components.js" defer></script>
+    <script src="logo-loader.js" defer></script>
+    <script src="seo.js" defer></script>
+    <script src="i18n-translations.js" defer></script>
+    <script src="i18n-pages.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="forms.js" defer></script>
+    <script src="vehicules-catalog.js" defer></script>
+    <script src="reservation-form.js" defer></script>
+    <script src="script-optimized.js" defer></script>
+</body>
+</html>

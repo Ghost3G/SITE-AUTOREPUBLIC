@@ -1,0 +1,5 @@
+# Le site charge uniquement images/vehicules/web/ (versions optimisées)
+<FilesMatch "\.(heic|HEIC|png|PNG)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
