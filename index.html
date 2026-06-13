@@ -8,8 +8,9 @@
     <script src="site-config.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" as="image" href="slider-images/2024-05-2025-toyota-landcruiser-prado-3.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="slider-images/lc300-header.jpg" fetchpriority="high">
     <link rel="stylesheet" href="styles.min.css">
+    <link rel="stylesheet" href="home-immersive.css">
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
@@ -21,11 +22,93 @@
     <!-- Professional Slider Section -->
     <section id="accueil" class="hero-slider">
         <div class="slider-container">
-            <div class="slider-wrapper">
-                <!-- Slide 1 - Toyota Land Cruiser Prado VIP 2025 -->
+                        <div class="slider-wrapper">
+                <!-- Slide 1 - Toyota Land Cruiser 300 -->
                 <div class="slide active">
                     <div class="slide-background">
-                        <img src="slider-images/2024-05-2025-toyota-landcruiser-prado-3.jpg" alt="Toyota Land Cruiser Prado VIP 2025" fetchpriority="high" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                        <img src="slider-images/lc300-header.jpg" alt="Toyota Land Cruiser 300" fetchpriority="high" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Toyota Land Cruiser 300</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-globe"></i>
+                                    <span>Icône Absolue</span>
+                                </div>
+                                <h1 class="slide-title">Toyota Land Cruiser <span class="highlight">300</span></h1>
+                                <p class="slide-description">L'icône du tout-terrain de luxe. Twin Turbo V6, suspension KDSS et confort royal pour dompter chaque terrain.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Twin Turbo V6</span>
+                                    <span class="feature-tag">KDSS</span>
+                                    <span class="feature-tag">Multi-Terrain</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - Toyota Land Cruiser 300 GR Sport -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/grs-image-1.webp" alt="Toyota Land Cruiser 300 GR Sport" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Toyota Land Cruiser 300 GR Sport</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-flag-checkered"></i>
+                                    <span>GR Sport</span>
+                                </div>
+                                <h1 class="slide-title">Land Cruiser 300 <span class="highlight">GR Sport</span></h1>
+                                <p class="slide-description">L'esprit Gazoo Racing au service du prestige. Châssis affûté, look sportif et capacités tout-terrain d'exception.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">GR Sport</span>
+                                    <span class="feature-tag">E-KDSS</span>
+                                    <span class="feature-tag">V6 Twin Turbo</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - Toyota Land Cruiser Prado VIP 2025 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/2024-05-2025-toyota-landcruiser-prado-3.jpg" alt="Toyota Land Cruiser Prado VIP 2025" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                         <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
                             <div style="text-align:center;">
                                 <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
@@ -41,11 +124,11 @@
                                     <i class="fas fa-star"></i>
                                     <span>Excellence 2025</span>
                                 </div>
-                                <h1 class="slide-title">Toyota Land Cruiser <span class="highlight">Prado VIP 2025</span></h1>
+                                <h1 class="slide-title">Land Cruiser <span class="highlight">Prado VIP 2025</span></h1>
                                 <p class="slide-description">L'alliance parfaite entre élégance brute et raffinement technologique. Dominez chaque route avec la stature d'un leader.</p>
                                 <div class="slide-features">
                                     <span class="feature-tag">4x4 Permanent</span>
-                                    <span class="feature-tag">Technologie Hybride</span>
+                                    <span class="feature-tag">7 Places VIP</span>
                                     <span class="feature-tag">Sécurité Avancée</span>
                                 </div>
                                 <div class="slide-buttons">
@@ -63,10 +146,92 @@
                     </div>
                 </div>
 
-                <!-- Slide 2 - Nissan Patrol -->
+                <!-- Slide 4 - Toyota Land Cruiser Prado 2025 -->
                 <div class="slide">
                     <div class="slide-background">
-                        <img src="slider-images/20-Nissan-Patrol-review.jpg" alt="Nissan Patrol" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                        <img src="slider-images/1731548809_Comment-l39Australie-a-aide-le-nouveau-Toyota-LandCruiser-Prado-2025.jpg" alt="Toyota Land Cruiser Prado 2025" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Toyota Land Cruiser Prado 2025</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-award"></i>
+                                    <span>Nouvelle Génération</span>
+                                </div>
+                                <h1 class="slide-title">Land Cruiser <span class="highlight">Prado 2025</span></h1>
+                                <p class="slide-description">La nouvelle génération Prado allie design affirmé, habitacle raffiné et capacités tout-terrain héritées du Land Cruiser.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Design 2025</span>
+                                    <span class="feature-tag">7 Places</span>
+                                    <span class="feature-tag">4x4 Intelligent</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 - Toyota Land Cruiser 70 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/2024_toyota_landcruiser_70_00.jpg" alt="Toyota Land Cruiser 70" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Toyota Land Cruiser 70</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Légende</span>
+                                </div>
+                                <h1 class="slide-title">Toyota Land Cruiser <span class="highlight">70</span></h1>
+                                <p class="slide-description">Le légendaire Land Cruiser 70, icône du tout-terrain depuis des décennies. Robustesse éprouvée et fiabilité inégalée.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Légende du 4x4</span>
+                                    <span class="feature-tag">Pick-up / Hardtop</span>
+                                    <span class="feature-tag">Fiabilité Toyota</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6 - Nissan Patrol -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/20-Nissan-Patrol-review.jpg" alt="Nissan Patrol" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                         <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
                             <div style="text-align:center;">
                                 <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
@@ -79,7 +244,7 @@
                         <div class="container">
                             <div class="content-wrapper">
                                 <div class="slide-badge">
-                                    <i class="fas fa-award"></i>
+                                    <i class="fas fa-shield-alt"></i>
                                     <span>Luxe & Performance</span>
                                 </div>
                                 <h1 class="slide-title">Nissan <span class="highlight">Patrol</span></h1>
@@ -104,92 +269,10 @@
                     </div>
                 </div>
 
-                <!-- Slide 3 - Toyota Land Cruiser -->
+                <!-- Slide 7 - Nissan Patrol 2025 -->
                 <div class="slide">
                     <div class="slide-background">
-                        <img src="slider-images/1731548809_Comment-l39Australie-a-aide-le-nouveau-Toyota-LandCruiser-Prado-2025.jpg" alt="Toyota Land Cruiser" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
-                            <div style="text-align:center;">
-                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
-                                <div>Toyota Land Cruiser 300</div>
-                            </div>
-                        </div>
-                        <div class="slide-overlay"></div>
-                    </div>
-                    <div class="slide-content">
-                        <div class="container">
-                            <div class="content-wrapper">
-                                <div class="slide-badge">
-                                    <i class="fas fa-globe"></i>
-                                    <span>Prestige International</span>
-                                </div>
-                                <h1 class="slide-title">Toyota Land Cruiser <span class="highlight">300</span></h1>
-                                <p class="slide-description">L'icône absolue. Héritage prestigieux et capacités souveraines pour dompter l'inaccessible avec un confort royal.</p>
-                                <div class="slide-features">
-                                    <span class="feature-tag">Twin Turbo V6</span>
-                                    <span class="feature-tag">KDSS</span>
-                                    <span class="feature-tag">Multi-Terrain</span>
-                                </div>
-                                <div class="slide-buttons">
-                                    <a href="vehicules.html" class="btn btn-primary">
-                                        <span>Prendre le Volant</span>
-                                        <i class="fas fa-arrow-right"></i>
-                                    </a>
-                                    <a href="contact.html" class="btn btn-secondary">
-                                        <span>S'Enquérir</span>
-                                        <i class="fas fa-play"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slide 4 - Ford Bronco Sport -->
-                <div class="slide">
-                    <div class="slide-background">
-                        <img src="slider-images/BroncoSport3_14072020_31417_1280_960.jpg" alt="Ford Bronco Sport" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
-                            <div style="text-align:center;">
-                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
-                                <div>Ford Bronco Sport</div>
-                            </div>
-                        </div>
-                        <div class="slide-overlay"></div>
-                    </div>
-                    <div class="slide-content">
-                        <div class="container">
-                            <div class="content-wrapper">
-                                <div class="slide-badge">
-                                    <i class="fas fa-mountain"></i>
-                                    <span>Aventure</span>
-                                </div>
-                                <h1 class="slide-title">Ford <span class="highlight">Bronco Sport</span></h1>
-                                <p class="slide-description">L'esprit d'aventure capturé dans un écrin de puissance. Exprimez votre liberté sans la moindre concession.</p>
-                                <div class="slide-features">
-                                    <span class="feature-tag">4x4 Intelligent</span>
-                                    <span class="feature-tag">Design Iconique</span>
-                                    <span class="feature-tag">Aventure</span>
-                                </div>
-                                <div class="slide-buttons">
-                                    <a href="vehicules.html" class="btn btn-primary">
-                                        <span>Prendre le Volant</span>
-                                        <i class="fas fa-arrow-right"></i>
-                                    </a>
-                                    <a href="contact.html" class="btn btn-secondary">
-                                        <span>S'Enquérir</span>
-                                        <i class="fas fa-play"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slide 5 - Nissan Patrol 2025 -->
-                <div class="slide">
-                    <div class="slide-background">
-                        <img src="slider-images/new-2025-nissan-patrol-launched-price-specs-features-details-7.jpg" alt="Nissan Patrol 2025" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                        <img src="slider-images/new-2025-nissan-patrol-launched-price-specs-features-details-7.jpg" alt="Nissan Patrol 2025" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                         <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
                             <div style="text-align:center;">
                                 <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
@@ -206,11 +289,11 @@
                                     <span>Nouveau Modèle</span>
                                 </div>
                                 <h1 class="slide-title">Nissan Patrol <span class="highlight">2025</span></h1>
-                                <p class="slide-description">Le nouveau Nissan Patrol 2025 redéfinit le luxe et la performance. Avec son design révolutionnaire et ses technologies de pointe, il incarne l'excellence automobile japonaise.</p>
+                                <p class="slide-description">Le nouveau Nissan Patrol 2025 redéfinit le luxe et la performance. Design révolutionnaire, technologies IA et V8 musclé.</p>
                                 <div class="slide-features">
-                                    <span class="feature-tag">Design Futuriste</span>
-                                    <span class="feature-tag">Technologies IA</span>
-                                    <span class="feature-tag">Performance V8</span>
+                                    <span class="feature-tag">V8 3.5L Twin Turbo</span>
+                                    <span class="feature-tag">ProPILOT</span>
+                                    <span class="feature-tag">7 Places Luxe</span>
                                 </div>
                                 <div class="slide-buttons">
                                     <a href="vehicules.html" class="btn btn-primary">
@@ -227,14 +310,547 @@
                     </div>
                 </div>
 
-                <!-- Slide 6 - Nouvelle Image 1 -->
+                <!-- Slide 8 - Cadillac Escalade-V -->
                 <div class="slide">
                     <div class="slide-background">
-                        <img src="slider-images/072d08f56138744d0c62e720554950c1.jpeg" alt="Véhicule Premium" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                        <img src="slider-images/2025-cadillac-escalade-v-101-scaled.jpg" alt="Cadillac Escalade-V" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                         <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
                             <div style="text-align:center;">
                                 <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
-                                <div>Véhicule Premium</div>
+                                <div>Cadillac Escalade-V</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-gem"></i>
+                                    <span>V-Series</span>
+                                </div>
+                                <h1 class="slide-title">Cadillac Escalade <span class="highlight">V</span></h1>
+                                <p class="slide-description">Le SUV ultra-luxueux le plus puissant de sa catégorie. Supercharged V8, finitions premium et présence royale absolue.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">V8 Supercharged</span>
+                                    <span class="feature-tag">V-Series</span>
+                                    <span class="feature-tag">Luxe Américain</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9 - Cadillac Escalade 2025 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/cadillac-escalade-2025-wallpaper1743168308479.png" alt="Cadillac Escalade 2025" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Cadillac Escalade 2025</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-crown"></i>
+                                    <span>Full-Size Luxury</span>
+                                </div>
+                                <h1 class="slide-title">Cadillac Escalade <span class="highlight">2025</span></h1>
+                                <p class="slide-description">Le summum du luxe américain. Espace généreux, technologies Curved OLED et finitions d'exception pour un voyage royal.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Curved OLED</span>
+                                    <span class="feature-tag">7-8 Places</span>
+                                    <span class="feature-tag">Super Cruise</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 10 - Range Rover Sport SV -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/2024-land-rover-range-rover-sport-sv-119-65ce303545779.jpg" alt="Range Rover Sport SV" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Range Rover Sport SV</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-crown"></i>
+                                    <span>Édition SV</span>
+                                </div>
+                                <h1 class="slide-title">Range Rover Sport <span class="highlight">SV</span></h1>
+                                <p class="slide-description">La quintessence britannique en version ultra-performance. Finition exclusive, étriers carbone et puissance souveraine.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">V8 TwinPower</span>
+                                    <span class="feature-tag">Étriers Carbone</span>
+                                    <span class="feature-tag">Finition SV</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 11 - Range Rover Sport -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/900.jpg" alt="Range Rover Sport" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Range Rover Sport</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-road"></i>
+                                    <span>British Luxury</span>
+                                </div>
+                                <h1 class="slide-title">Range Rover <span class="highlight">Sport</span></h1>
+                                <p class="slide-description">Élégance britannique et polyvalence sans compromis. Dynamisme, prestige et maîtrise sur tous les terrains.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">4x4 Intelligent</span>
+                                    <span class="feature-tag">Design Iconique</span>
+                                    <span class="feature-tag">Luxe Intérieur</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 12 - Range Rover Sport -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/172fc2519721439d88f84c475feb5e58.PNG" alt="Range Rover Sport" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Range Rover Sport</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-mountain-sun"></i>
+                                    <span>Prestige Routier</span>
+                                </div>
+                                <h1 class="slide-title">Range Rover Sport <span class="highlight">Elite</span></h1>
+                                <p class="slide-description">Silhouette athlétique et raffinement britannique. Un SUV de prestige conçu pour voyager avec élégance sur routes et pistes.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Terrain Response</span>
+                                    <span class="feature-tag">Meridian Audio</span>
+                                    <span class="feature-tag">Flush Handles</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 13 - Mercedes-Benz EQ -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/112237.jpg" alt="Mercedes-Benz EQ" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Mercedes-Benz EQ</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-bolt"></i>
+                                    <span>Électrique Premium</span>
+                                </div>
+                                <h1 class="slide-title">Mercedes-Benz <span class="highlight">EQ</span></h1>
+                                <p class="slide-description">Le luxe allemand réinventé pour l'ère électrique. Silence absolu, technologies MBUX et performance instantanée.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">100% Électrique</span>
+                                    <span class="feature-tag">MBUX Hyperscreen</span>
+                                    <span class="feature-tag">Autonomie Étendue</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 14 - Jetour T2 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/jetour-t2-top-things-to-know-uae-3.jpg" alt="Jetour T2" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Jetour T2</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-water"></i>
+                                    <span>Tout-Terrain</span>
+                                </div>
+                                <h1 class="slide-title">Jetour <span class="highlight">T2</span></h1>
+                                <p class="slide-description">Capacités tout-terrain impressionnantes. Franchissement, robustesse et design carré pour les aventures les plus exigeantes.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">4x4</span>
+                                    <span class="feature-tag">Wading Depth</span>
+                                    <span class="feature-tag">Design Robust</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 15 - Jetour T2 i-DM -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/d9f9eb825afae39d50a48c63dbd7f8eefd5c5570.jpg" alt="Jetour T2 i-DM" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Jetour T2 i-DM</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-compass"></i>
+                                    <span>i-DM Hybrid</span>
+                                </div>
+                                <h1 class="slide-title">Jetour T2 <span class="highlight">i-DM</span></h1>
+                                <p class="slide-description">Motorisation hybride rechargeable i-DM, connectivité avancée et SUV au design audacieux pour l'aventure moderne.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">i-DM PHEV</span>
+                                    <span class="feature-tag">SUV Connecté</span>
+                                    <span class="feature-tag">LED Matrix</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 16 - Jetour T2 Launch -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/Jetour-T2-launching-this-month.webp" alt="Jetour T2 Launch" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Jetour T2 Launch</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Nouveauté 2025</span>
+                                </div>
+                                <h1 class="slide-title">Jetour <span class="highlight">T2</span></h1>
+                                <p class="slide-description">L'avenir du SUV robuste et connecté arrive au showroom AutoRepublic. Design carré, technologies et esprit d'aventure.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Nouveau 2025</span>
+                                    <span class="feature-tag">SUV 4x4</span>
+                                    <span class="feature-tag">Showroom AR</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 17 - Jetour T2 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/T2.png" alt="Jetour T2" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Jetour T2</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-car-side"></i>
+                                    <span>Design Iconique</span>
+                                </div>
+                                <h1 class="slide-title">Jetour T2 <span class="highlight">Premium</span></h1>
+                                <p class="slide-description">Silhouette boxy distinctive, finitions soignées et habitacle spacieux. Le SUV qui affirme votre personnalité.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Design Boxy</span>
+                                    <span class="feature-tag">Toit Rails</span>
+                                    <span class="feature-tag">Intérieur Premium</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 18 - BAW 212 -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/IZPU0961.png" alt="BAW 212" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>BAW 212</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-wind"></i>
+                                    <span>Aventure Pure</span>
+                                </div>
+                                <h1 class="slide-title">BAW <span class="highlight">212</span></h1>
+                                <p class="slide-description">L'esprit off-road authentique en pleine action. Compact, robuste et prêt pour les pistes les plus exigeantes.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">4x4 Authentique</span>
+                                    <span class="feature-tag">Dust & Trail</span>
+                                    <span class="feature-tag">Tout-Terrain</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 19 - BAW 212 Desert -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/ZYJ_5283.jpg" alt="BAW 212 Desert" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>BAW 212 Desert</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-sun"></i>
+                                    <span>Exploration</span>
+                                </div>
+                                <h1 class="slide-title">BAW 212 <span class="highlight">Explorer</span></h1>
+                                <p class="slide-description">Conçu pour l'exploration. Look rétro-moderne, garde au sol élevée et capacités 4x4 pour les terrains arides.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">Look Iconique</span>
+                                    <span class="feature-tag">4x4</span>
+                                    <span class="feature-tag">Exploration</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 20 - Ford Bronco Sport -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/BroncoSport3_14072020_31417_1280_960.jpg" alt="Ford Bronco Sport" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Ford Bronco Sport</div>
+                            </div>
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <div class="content-wrapper">
+                                <div class="slide-badge">
+                                    <i class="fas fa-tree"></i>
+                                    <span>Aventure</span>
+                                </div>
+                                <h1 class="slide-title">Ford <span class="highlight">Bronco Sport</span></h1>
+                                <p class="slide-description">L'esprit d'aventure capturé dans un écrin de puissance. Exprimez votre liberté sans la moindre concession.</p>
+                                <div class="slide-features">
+                                    <span class="feature-tag">4x4 Intelligent</span>
+                                    <span class="feature-tag">Design Iconique</span>
+                                    <span class="feature-tag">Trail Control</span>
+                                </div>
+                                <div class="slide-buttons">
+                                    <a href="vehicules.html" class="btn btn-primary">
+                                        <span>Prendre le Volant</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                    <a href="contact.html" class="btn btn-secondary">
+                                        <span>S'Enquérir</span>
+                                        <i class="fas fa-play"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 21 - Collection Premium AutoRepublic -->
+                <div class="slide">
+                    <div class="slide-background">
+                        <img src="slider-images/072d08f56138744d0c62e720554950c1.jpeg" alt="Collection Premium AutoRepublic" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
+                            <div style="text-align:center;">
+                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
+                                <div>Collection Premium AutoRepublic</div>
                             </div>
                         </div>
                         <div class="slide-overlay"></div>
@@ -246,11 +862,11 @@
                                     <i class="fas fa-gem"></i>
                                     <span>Premium Collection</span>
                                 </div>
-                                <h1 class="slide-title">Véhicules <span class="highlight">Premium</span></h1>
-                                <p class="slide-description">Découvrez notre collection exclusive de véhicules premium, sélectionnés pour leur qualité exceptionnelle et leur performance remarquable.</p>
+                                <h1 class="slide-title">Collection <span class="highlight">Premium</span></h1>
+                                <p class="slide-description">Découvrez notre sélection exclusive de véhicules premium, choisis un par un pour leur qualité et leur prestige.</p>
                                 <div class="slide-features">
                                     <span class="feature-tag">Qualité Premium</span>
-                                    <span class="feature-tag">Performance</span>
+                                    <span class="feature-tag">Showroom Gombe</span>
                                     <span class="feature-tag">Exclusivité</span>
                                 </div>
                                 <div class="slide-buttons">
@@ -268,14 +884,14 @@
                     </div>
                 </div>
 
-                <!-- Slide 7 - Toyota Land Cruiser 70 -->
+                <!-- Slide 22 - Innovation Automobile -->
                 <div class="slide">
                     <div class="slide-background">
-                        <img src="slider-images/2024_toyota_landcruiser_70_00.jpg" alt="Toyota Land Cruiser 70" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                        <img src="slider-images/tdjvr2ekckxdd6nowiou.avif" alt="Innovation Automobile" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
                         <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
                             <div style="text-align:center;">
                                 <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
-                                <div>Toyota Land Cruiser 70</div>
+                                <div>Innovation Automobile</div>
                             </div>
                         </div>
                         <div class="slide-overlay"></div>
@@ -284,56 +900,15 @@
                         <div class="container">
                             <div class="content-wrapper">
                                 <div class="slide-badge">
-                                    <i class="fas fa-mountain"></i>
-                                    <span>Légende</span>
-                                </div>
-                                <h1 class="slide-title">Toyota Land Cruiser <span class="highlight">70</span></h1>
-                                <p class="slide-description">Le légendaire Land Cruiser 70, icône du tout-terrain depuis des décennies. Une robustesse éprouvée et une fiabilité inégalée pour toutes vos aventures.</p>
-                                <div class="slide-features">
-                                    <span class="feature-tag">Légende du 4x4</span>
-                                    <span class="feature-tag">Robustesse</span>
-                                    <span class="feature-tag">Fiabilité</span>
-                                </div>
-                                <div class="slide-buttons">
-                                    <a href="vehicules.html" class="btn btn-primary">
-                                        <span>Prendre le Volant</span>
-                                        <i class="fas fa-arrow-right"></i>
-                                    </a>
-                                    <a href="contact.html" class="btn btn-secondary">
-                                        <span>S'Enquérir</span>
-                                        <i class="fas fa-play"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Slide 8 - Véhicule Moderne -->
-                <div class="slide">
-                    <div class="slide-background">
-                        <img src="slider-images/tdjvr2ekckxdd6nowiou.avif" alt="Véhicule Moderne" loading="lazy" decoding="async" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-                        <div class="placeholder-image" style="display:none; width:100%; height:100%; background:linear-gradient(135deg, #1a1a1a, #333); align-items:center; justify-content:center; color:white; font-size:2rem;">
-                            <div style="text-align:center;">
-                                <i class="fas fa-car" style="font-size:4rem; margin-bottom:1rem; color:#dc2626;"></i>
-                                <div>Véhicule Moderne</div>
-                            </div>
-                        </div>
-                        <div class="slide-overlay"></div>
-                    </div>
-                    <div class="slide-content">
-                        <div class="container">
-                            <div class="content-wrapper">
-                                <div class="slide-badge">
-                                    <i class="fas fa-bolt"></i>
+                                    <i class="fas fa-microchip"></i>
                                     <span>Innovation</span>
                                 </div>
                                 <h1 class="slide-title">Technologie <span class="highlight">Moderne</span></h1>
-                                <p class="slide-description">Plongez dans l'avenir de l'automobile avec nos véhicules équipés des dernières technologies et innovations pour une expérience de conduite révolutionnaire.</p>
+                                <p class="slide-description">Plongez dans l'avenir de l'automobile avec nos véhicules équipés des dernières innovations et connectivité avancée.</p>
                                 <div class="slide-features">
-                                    <span class="feature-tag">Technologie IA</span>
-                                    <span class="feature-tag">Électrique</span>
                                     <span class="feature-tag">Connectivité</span>
+                                    <span class="feature-tag">Design Futuriste</span>
+                                    <span class="feature-tag">Performance</span>
                                 </div>
                                 <div class="slide-buttons">
                                     <a href="vehicules.html" class="btn btn-primary">
@@ -349,18 +924,6 @@
                         </div>
                     </div>
                 </div>
-            </div>
-
-            <!-- Navigation Dots -->
-            <div class="slider-dots">
-                <span class="dot active" data-slide="0"></span>
-                <span class="dot" data-slide="1"></span>
-                <span class="dot" data-slide="2"></span>
-                <span class="dot" data-slide="3"></span>
-                <span class="dot" data-slide="4"></span>
-                <span class="dot" data-slide="5"></span>
-                <span class="dot" data-slide="6"></span>
-                <span class="dot" data-slide="7"></span>
             </div>
 
         </div>

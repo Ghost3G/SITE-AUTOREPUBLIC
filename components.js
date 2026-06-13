@@ -39,12 +39,18 @@ function getSocial() {
     };
 }
 
+function isHomePage() {
+    const file = (window.location.pathname.split('/').pop() || 'index.html');
+    return !file || file === 'index.html';
+}
+
 function generateNavigation(activePage = '') {
     const currentPage = activePage || getCurrentPage();
     const social = getSocial();
+    const immersiveClass = isHomePage() ? ' navbar--immersive' : '';
 
     return `
-    <nav class="navbar notranslate" aria-label="Navigation principale" translate="no">
+    <nav class="navbar notranslate${immersiveClass}" aria-label="Navigation principale" translate="no">
         <div class="nav-container">
             <div class="nav-brand-cluster">
                 <a href="index.html" class="logo-container" aria-label="Retour à l'accueil">
@@ -193,6 +199,7 @@ if (typeof module !== 'undefined' && module.exports) {
 
 if (typeof document !== 'undefined') {
     document.addEventListener('DOMContentLoaded', () => {
+        if (isHomePage()) document.body.classList.add('page-home');
         document.body.insertAdjacentHTML('afterbegin', generateNavigation());
         document.body.insertAdjacentHTML('beforeend', generateFooter());
         document.body.insertAdjacentHTML('beforeend', generateFloatingButtons());

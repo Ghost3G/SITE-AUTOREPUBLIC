@@ -4891,6 +4891,21 @@ html {
     background: rgba(255, 255, 255, 0.6);
 }
 
+@media (max-width: 768px) {
+    .slider-dots {
+        gap: 0.45rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 92%;
+        bottom: 1rem;
+    }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+    }
+}
+
 /* Navigation Arrows — désactivées (auto-play + dots + swipe) */
 .slider-nav {
     display: none !important;

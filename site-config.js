@@ -23,6 +23,9 @@ window.SITE_CONFIG = {
     analytics: {
         ga4: ''
     },
+    slider: {
+        intervalMs: 3000
+    },
     social: {
         facebook: 'https://www.facebook.com/autorepublicrdc',
         instagram: 'https://www.instagram.com/autorepublicrdc',
@@ -47,7 +50,7 @@ window.SITE_CONFIG = {
         'index.html': {
             title: 'AUTOREPUBLIC — Concession automobile premium à Kinshasa',
             description: 'Vente, location et garage de véhicules premium à Kinshasa. Toyota, Nissan, Mercedes-AMG, Lexus et plus. Conciergerie WhatsApp 24/7.',
-            image: 'slider-images/2024-05-2025-toyota-landcruiser-prado-3.jpg'
+            image: 'slider-images/lc300-header.jpg'
         },
         'vehicules.html': {
             title: 'Nos Véhicules — Catalogue AutoRepublic Kinshasa',

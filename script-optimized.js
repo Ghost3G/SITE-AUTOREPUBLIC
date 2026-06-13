@@ -73,65 +73,97 @@ class AutoRepublicApp {
     // ============================================
 
     initNavigation() {
-        this.navbar = document.querySelector('.navbar');
-        this.navToggle = document.getElementById('nav-toggle');
-        this.navMenu = document.getElementById('nav-menu');
+        const bindNavigation = () => {
+            if (this._navBound) return;
 
-        if (!this.navbar) return;
+            this.navbar = document.querySelector('.navbar');
+            this.navToggle = document.getElementById('nav-toggle');
+            this.navMenu = document.getElementById('nav-menu');
 
-        // Mobile menu toggle
-        if (this.navToggle && this.navMenu) {
-            this.navToggle.addEventListener('click', () => {
-                this.navMenu.classList.toggle('active');
-                this.navToggle.classList.toggle('active');
-                const isOpen = this.navMenu.classList.contains('active');
-                this.navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                document.body.classList.toggle('menu-open', isOpen);
-            });
+            if (!this.navbar) return;
+            this._navBound = true;
 
-            // Close menu when clicking outside
-            document.addEventListener('click', (e) => {
-                if (this.navMenu.classList.contains('active') &&
-                    !this.navMenu.contains(e.target) &&
-                    !this.navToggle.contains(e.target)) {
-                    this.navMenu.classList.remove('active');
-                    this.navToggle.classList.remove('active');
-                    this.navToggle.setAttribute('aria-expanded', 'false');
-                    document.body.classList.remove('menu-open');
-                }
-            });
-
-            this.navMenu.querySelectorAll('.nav-link, .nav-reserve-btn, .nav-contact-pill').forEach(link => {
-                link.addEventListener('click', () => {
-                    this.navMenu.classList.remove('active');
-                    this.navToggle.classList.remove('active');
-                    this.navToggle.setAttribute('aria-expanded', 'false');
-                    document.body.classList.remove('menu-open');
+            // Mobile menu toggle
+            if (this.navToggle && this.navMenu) {
+                this.navToggle.addEventListener('click', () => {
+                    this.navMenu.classList.toggle('active');
+                    this.navToggle.classList.toggle('active');
+                    const isOpen = this.navMenu.classList.contains('active');
+                    this.navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    document.body.classList.toggle('menu-open', isOpen);
                 });
-            });
-        }
 
-        // Navbar scroll effect avec debounce
-        const handleScroll = throttle(() => {
-            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-            
-            if (scrollTop > 50) {
-                this.navbar.classList.add('scrolled');
-            } else {
-                this.navbar.classList.remove('scrolled');
+                document.addEventListener('click', (e) => {
+                    if (this.navMenu.classList.contains('active') &&
+                        !this.navMenu.contains(e.target) &&
+                        !this.navToggle.contains(e.target)) {
+                        this.navMenu.classList.remove('active');
+                        this.navToggle.classList.remove('active');
+                        this.navToggle.setAttribute('aria-expanded', 'false');
+                        document.body.classList.remove('menu-open');
+                    }
+                });
+
+                this.navMenu.querySelectorAll('.nav-link, .nav-reserve-btn, .nav-contact-pill').forEach(link => {
+                    link.addEventListener('click', () => {
+                        this.navMenu.classList.remove('active');
+                        this.navToggle.classList.remove('active');
+                        this.navToggle.setAttribute('aria-expanded', 'false');
+                        document.body.classList.remove('menu-open');
+                    });
+                });
             }
 
-            // Hide/show navbar on scroll
-            if (scrollTop > this.lastScrollTop && scrollTop > 100) {
-                this.navbar.style.transform = 'translateY(-100%)';
-            } else {
-                this.navbar.style.transform = 'translateY(0)';
-            }
+            const isImmersive = this.navbar.classList.contains('navbar--immersive');
+            const heroSection = document.querySelector('.hero-slider');
 
-            this.lastScrollTop = scrollTop;
-        }, 10);
+            const handleScroll = throttle(() => {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
 
-        window.addEventListener('scroll', handleScroll, { passive: true });
+                if (isImmersive) {
+                    const heroEnd = heroSection ? heroSection.offsetHeight - 80 : 500;
+
+                    if (scrollTop > 48) {
+                        this.navbar.classList.add('navbar--visible');
+                        document.body.classList.add('navbar-revealed');
+                    } else {
+                        this.navbar.classList.remove('navbar--visible', 'navbar--solid', 'scrolled');
+                        document.body.classList.remove('navbar-revealed');
+                    }
+
+                    if (scrollTop > heroEnd) {
+                        this.navbar.classList.add('navbar--solid', 'scrolled');
+                    } else if (scrollTop > 48) {
+                        this.navbar.classList.remove('navbar--solid');
+                        this.navbar.classList.add('scrolled');
+                    }
+
+                    this.navbar.style.transform = '';
+                    this.lastScrollTop = scrollTop;
+                    return;
+                }
+
+                if (scrollTop > 50) {
+                    this.navbar.classList.add('scrolled');
+                } else {
+                    this.navbar.classList.remove('scrolled');
+                }
+
+                if (scrollTop > this.lastScrollTop && scrollTop > 100) {
+                    this.navbar.style.transform = 'translateY(-100%)';
+                } else {
+                    this.navbar.style.transform = 'translateY(0)';
+                }
+
+                this.lastScrollTop = scrollTop;
+            }, 10);
+
+            window.addEventListener('scroll', handleScroll, { passive: true });
+            handleScroll();
+        };
+
+        bindNavigation();
+        document.addEventListener('components-ready', bindNavigation, { once: true });
     }
 
     // ============================================
@@ -322,8 +354,24 @@ class AutoRepublicApp {
 
         if (slides.length === 0) return;
 
+        const slideIntervalMs = (window.SITE_CONFIG && window.SITE_CONFIG.slider && window.SITE_CONFIG.slider.intervalMs) || 3000;
         let currentSlide = 0;
         let slideInterval = null;
+        let brandSignature = null;
+
+        if (document.querySelector('.hero-slider')) {
+            brandSignature = this.initBrandSignature(sliderContainer);
+        }
+
+        const preloadSlideImage = (index) => {
+            const slide = slides[index];
+            if (!slide) return;
+            const img = slide.querySelector('.slide-background img');
+            if (!img || img.complete || img.dataset.preloaded) return;
+            const preloader = new Image();
+            preloader.src = img.currentSrc || img.src;
+            img.dataset.preloaded = '1';
+        };
 
         const showSlide = (index) => {
             slides.forEach(slide => slide.classList.remove('active'));
@@ -333,6 +381,9 @@ class AutoRepublicApp {
             if (dots[index]) dots[index].classList.add('active');
 
             currentSlide = index;
+            preloadSlideImage((index + 1) % slides.length);
+            preloadSlideImage((index + 2) % slides.length);
+            if (brandSignature) brandSignature.update(index, slides[index]);
         };
 
         const nextSlide = () => {
@@ -347,7 +398,7 @@ class AutoRepublicApp {
 
         const startSlideInterval = () => {
             if (slideInterval) clearInterval(slideInterval);
-            slideInterval = setInterval(nextSlide, 6000);
+            slideInterval = setInterval(nextSlide, slideIntervalMs);
         };
 
         const stopSlideInterval = () => {
@@ -394,6 +445,96 @@ class AutoRepublicApp {
         // Initialize
         showSlide(0);
         startSlideInterval();
+    }
+
+    initBrandSignature(container) {
+        const signature = document.createElement('div');
+        signature.className = 'slider-brand-signature is-on-dark';
+        signature.setAttribute('aria-hidden', 'true');
+        signature.innerHTML = `
+            <div class="brand-sig-mark">
+                <div class="brand-sig-logo-wrap">
+                    <img class="brand-sig-logo brand-sig-logo--dark" src="logo-officiel/logo.png" alt="" decoding="async"
+                         onerror="this.onerror=null;this.src='logo-officiel/logo.jpg';" />
+                    <img class="brand-sig-logo brand-sig-logo--light" src="logo-officiel/logoblanc.png" alt="" decoding="async"
+                         onerror="this.onerror=null;this.classList.add('is-missing');" />
+                </div>
+                <div class="brand-sig-copy">
+                    <span class="brand-sig-line">Votre</span>
+                    <span class="brand-sig-line">Concessionnaire</span>
+                    <span class="brand-sig-line">
+                        Automobile <em class="brand-sig-expert">Expert</em>
+                    </span>
+                </div>
+            </div>
+        `;
+
+        container.appendChild(signature);
+
+        const expertWord = signature.querySelector('.brand-sig-expert');
+        const accentDark = ['#C5A059', '#e8c47a', '#C5A059', '#ff6b6b'];
+        const accentLight = ['#9B111E', '#7a0d18', '#b08d4a', '#9B111E'];
+
+        const detectBrightness = (slideEl) => {
+            const img = slideEl && slideEl.querySelector('.slide-background img');
+            if (!img || !img.naturalWidth) return null;
+
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d', { willReadFrequently: true });
+            if (!ctx) return null;
+
+            const sampleW = 64;
+            const sampleH = 48;
+            canvas.width = sampleW;
+            canvas.height = sampleH;
+
+            const sx = img.naturalWidth * 0.5;
+            const sy = img.naturalHeight * 0.62;
+            const sw = img.naturalWidth * 0.45;
+            const sh = img.naturalHeight * 0.35;
+
+            try {
+                ctx.drawImage(img, sx, sy, sw, sh, 0, 0, sampleW, sampleH);
+                const { data } = ctx.getImageData(0, 0, sampleW, sampleH);
+                let luminance = 0;
+
+                for (let i = 0; i < data.length; i += 4) {
+                    luminance += 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+                }
+
+                return (luminance / (data.length / 4)) > 145 ? 'light' : 'dark';
+            } catch {
+                return null;
+            }
+        };
+
+        const applyTheme = (slideEl, index) => {
+            const detected = detectBrightness(slideEl);
+            const theme = detected || signature.dataset.theme || 'dark';
+
+            signature.dataset.theme = theme;
+            signature.classList.toggle('is-on-light', theme === 'light');
+            signature.classList.toggle('is-on-dark', theme === 'dark');
+
+            if (expertWord) {
+                const palette = theme === 'light' ? accentLight : accentDark;
+                expertWord.style.color = palette[index % palette.length];
+            }
+        };
+
+        return {
+            update(index, slideEl) {
+                const img = slideEl && slideEl.querySelector('.slide-background img');
+
+                const run = () => applyTheme(slideEl, index);
+
+                if (img && !img.complete) {
+                    img.addEventListener('load', run, { once: true });
+                } else {
+                    run();
+                }
+            }
+        };
     }
 
     initFeaturedVehicleCarousels() {

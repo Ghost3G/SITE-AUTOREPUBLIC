@@ -8,7 +8,7 @@ window.I18N_PAGES = {
     },
 
     'index.html'(t, setText, setHtml) {
-        const slideKeys = ['s1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'];
+        const slideKeys = Array.from({ length: 22 }, (_, i) => `s${i + 1}`);
         document.querySelectorAll('.hero-slider .slide').forEach((slide, i) => {
             const k = slideKeys[i];
             if (!k) return;
